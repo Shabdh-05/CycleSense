@@ -246,7 +246,7 @@ Built in [app.py](app.py) and [src/dashboard_utils.py](src/dashboard_utils.py) w
 
 ```bash
 # 1. Clone the repository and enter the project directory
-git clone <repository-url>
+git clone https://github.com/Shabdh-05/CycleSense
 cd CycleSense
 
 # 2. Create and activate a virtual environment
