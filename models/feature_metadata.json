@@ -1,0 +1,149 @@
+{
+  "model_file": "models/bike_model.joblib",
+  "model_name": "Gradient Boosting (OHE)",
+  "sklearn_version": "1.7.2",
+  "target_variable": "cnt",
+  "target_description": "Total hourly bike rentals (casual + registered)",
+  "historical_training_scope": "Capital Bikeshare Washington D.C. (2011-01-01 to 2012-08-31); not calibrated for 2026 demand.",
+  "required_input_features": [
+    "season",
+    "yr",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "excluded_leakage_and_id_columns": [
+    "instant",
+    "dteday",
+    "timestamp",
+    "casual",
+    "registered",
+    "cnt"
+  ],
+  "engineered_features": [
+    "hr_sin",
+    "hr_cos",
+    "mnth_sin",
+    "mnth_cos",
+    "weekday_sin",
+    "weekday_cos",
+    "is_weekend",
+    "is_commute_window"
+  ],
+  "one_hot_encoded_categoricals": [
+    "season",
+    "weathersit",
+    "weekday"
+  ],
+  "input_schema": {
+    "season": {
+      "type": "int",
+      "allowed_range": [
+        1,
+        4
+      ],
+      "mapping": {
+        "1": "Winter",
+        "2": "Spring",
+        "3": "Summer",
+        "4": "Fall"
+      }
+    },
+    "yr": {
+      "type": "int",
+      "allowed_range": [
+        0,
+        1
+      ],
+      "mapping": {
+        "0": 2011,
+        "1": 2012
+      }
+    },
+    "mnth": {
+      "type": "int",
+      "allowed_range": [
+        1,
+        12
+      ]
+    },
+    "hr": {
+      "type": "int",
+      "allowed_range": [
+        0,
+        23
+      ]
+    },
+    "holiday": {
+      "type": "int",
+      "allowed_range": [
+        0,
+        1
+      ]
+    },
+    "weekday": {
+      "type": "int",
+      "allowed_range": [
+        0,
+        6
+      ],
+      "mapping": {
+        "0": "Sunday",
+        "6": "Saturday"
+      }
+    },
+    "workingday": {
+      "type": "int",
+      "allowed_range": [
+        0,
+        1
+      ]
+    },
+    "weathersit": {
+      "type": "int",
+      "allowed_range": [
+        1,
+        4
+      ]
+    },
+    "temp": {
+      "type": "float",
+      "allowed_range": [
+        0.0,
+        1.0
+      ],
+      "note": "Normalized ambient temperature: (temp_c + 8) / 47"
+    },
+    "atemp": {
+      "type": "float",
+      "allowed_range": [
+        0.0,
+        1.0
+      ],
+      "note": "Normalized feels-like temperature: (atemp_c + 16) / 66"
+    },
+    "hum": {
+      "type": "float",
+      "allowed_range": [
+        0.0,
+        1.0
+      ],
+      "note": "Normalized humidity: humidity_percent / 100"
+    },
+    "windspeed": {
+      "type": "float",
+      "allowed_range": [
+        0.0,
+        1.0
+      ],
+      "note": "Normalized windspeed: windspeed_original / 67"
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "selected_model": "Gradient Boosting (OHE)",
+  "split_strategy": "chronological_holdout",
+  "split_timestamp": "2012-09-01 00:00:00",
+  "train_period": {
+    "start": "2011-01-01 00:00:00",
+    "end": "2012-08-31 23:00:00",
+    "n_rows": 14491
+  },
+  "test_period": {
+    "start": "2012-09-01 00:00:00",
+    "end": "2012-12-31 23:00:00",
+    "n_rows": 2888
+  },
+  "holdout_comparison": [
+    {
+      "Model": "Gradient Boosting (OHE)",
+      "Train_MAE": 20.270124269500535,
+      "Train_RMSE": 31.08882278956756,
+      "Train_R2": 0.9671224501988595,
+      "Test_MAE": 47.584154432634925,
+      "Test_RMSE": 70.86988487476643,
+      "Test_R2": 0.8939966995832189,
+      "Raw_Neg_Test_Preds": 4
+    },
+    {
+      "Model": "Gradient Boosting (OHE, No atemp)",
+      "Train_MAE": 20.28231749644445,
+      "Train_RMSE": 31.198022447149118,
+      "Train_R2": 0.9668910794240092,
+      "Test_MAE": 49.09310378215785,
+      "Test_RMSE": 72.13339640376464,
+      "Test_R2": 0.8901832224689512,
+      "Raw_Neg_Test_Preds": 23
+    },
+    {
+      "Model": "Gradient Boosting (Integer Cat)",
+      "Train_MAE": 20.287350897641765,
+      "Train_RMSE": 31.190822118040344,
+      "Train_R2": 0.9669063603678483,
+      "Test_MAE": 48.35668576156652,
+      "Test_RMSE": 72.18002960655983,
+      "Test_R2": 0.8900411866388461,
+      "Raw_Neg_Test_Preds": 12
+    },
+    {
+      "Model": "Random Forest (Integer Cat)",
+      "Train_MAE": 11.42654830326744,
+      "Train_RMSE": 19.57993085347616,
+      "Train_R2": 0.9869589308692476,
+      "Test_MAE": 48.539915308423886,
+      "Test_RMSE": 73.6939979324491,
+      "Test_R2": 0.8853800622179233,
+      "Raw_Neg_Test_Preds": 0
+    },
+    {
+      "Model": "Random Forest (OHE)",
+      "Train_MAE": 11.41121243038527,
+      "Train_RMSE": 19.527974228623357,
+      "Train_R2": 0.9870280496984751,
+      "Test_MAE": 50.47636609735294,
+      "Test_RMSE": 75.71545849721718,
+      "Test_R2": 0.8790056625195302,
+      "Raw_Neg_Test_Preds": 0
+    },
+    {
+      "Model": "Random Forest (OHE, No atemp)",
+      "Train_MAE": 11.644199189731744,
+      "Train_RMSE": 20.085163522815424,
+      "Train_R2": 0.9862772347735179,
+      "Test_MAE": 51.41237912460731,
+      "Test_RMSE": 76.73052095466345,
+      "Test_R2": 0.8757397490556984,
+      "Raw_Neg_Test_Preds": 0
+    },
+    {
+      "Model": "Linear Regression",
+      "Train_MAE": 63.85930286676869,
+      "Train_RMSE": 84.73650209382693,
+      "Train_R2": 0.7557514723234826,
+      "Test_MAE": 88.30290682197302,
+      "Test_RMSE": 119.09819592526361,
+      "Test_R2": 0.7006313640137052,
+      "Raw_Neg_Test_Preds": 36
+    },
+    {
+      "Model": "Baseline (hr x workingday)",
+      "Train_MAE": 68.82208894242545,
+      "Train_RMSE": 103.90749398082487,
+      "Train_R2": 0.6327306967774174,
+      "Test_MAE": 94.77953487816268,
+      "Test_RMSE": 138.5271459639664,
+      "Test_R2": 0.5949900376376186,
+      "Raw_Neg_Test_Preds": 0
+    }
+  ],
+  "best_model_clipped_test_metrics": {
+    "MAE": 47.58211191632032,
+    "RMSE": 70.86960959291972,
+    "R2": 0.8939975230847013
+  },
+  "time_series_cv": {
+    "n_splits": 5,
+    "folds": [
+      {
+        "fold": 1,
+        "train_n": 2416,
+        "train_start": "2011-01-01 00:00:00",
+        "train_end": "2011-04-15 13:00:00",
+        "val_n": 2415,
+        "val_start": "2011-04-15 14:00:00",
+        "val_end": "2011-07-25 04:00:00"
+      },
+      {
+        "fold": 2,
+        "train_n": 4831,
+        "train_start": "2011-01-01 00:00:00",
+        "train_end": "2011-07-25 04:00:00",
+        "val_n": 2415,
+        "val_start": "2011-07-25 05:00:00",
+        "val_end": "2011-11-03 12:00:00"
+      },
+      {
+        "fold": 3,
+        "train_n": 7246,
+        "train_start": "2011-01-01 00:00:00",
+        "train_end": "2011-11-03 12:00:00",
+        "val_n": 2415,
+        "val_start": "2011-11-03 13:00:00",
+        "val_end": "2012-02-12 11:00:00"
+      },
+      {
+        "fold": 4,
+        "train_n": 9661,
+        "train_start": "2011-01-01 00:00:00",
+        "train_end": "2012-02-12 11:00:00",
+        "val_n": 2415,
+        "val_start": "2012-02-12 12:00:00",
+        "val_end": "2012-05-23 08:00:00"
+      },
+      {
+        "fold": 5,
+        "train_n": 12076,
+        "train_start": "2011-01-01 00:00:00",
+        "train_end": "2012-05-23 08:00:00",
+        "val_n": 2415,
+        "val_start": "2012-05-23 09:00:00",
+        "val_end": "2012-08-31 23:00:00"
+      }
+    ],
+    "model_results": {
+      "Baseline (hr x workingday)": {
+        "fold_mae": [
+          111.4747,
+          60.7631,
+          40.8487,
+          95.4498,
+          125.431
+        ],
+        "fold_rmse": [
+          145.8893,
+          85.5048,
+          63.1548,
+          140.982,
+          165.5455
+        ],
+        "fold_r2": [
+          0.0372,
+          0.6637,
+          0.714,
+          0.4996,
+          0.4363
+        ],
+        "mean_mae": 86.79347433737807,
+        "std_mae": 31.5133613355317,
+        "mean_rmse": 120.21530439466797,
+        "std_rmse": 39.00244872285568,
+        "mean_r2": 0.47015296049846855,
+        "std_r2": 0.23931082284041924
+      },
+      "Linear Regression": {
+        "fold_mae": [
+          80.9979,
+          68.6937,
+          65.0435,
+          81.8956,
+          98.6602
+        ],
+        "fold_rmse": [
+          110.4164,
+          91.0051,
+          81.3386,
+          114.2065,
+          124.3129
+        ],
+        "fold_r2": [
+          0.4485,
+          0.619,
+          0.5255,
+          0.6716,
+          0.6821
+        ],
+        "mean_mae": 79.05819275306652,
+        "std_mae": 11.83117827865406,
+        "mean_rmse": 104.25590166491698,
+        "std_rmse": 15.748255876880414,
+        "mean_r2": 0.5893638516212043,
+        "std_r2": 0.08963136053471675
+      },
+      "Random Forest (OHE)": {
+        "fold_mae": [
+          63.0262,
+          35.2694,
+          50.745,
+          72.1749,
+          43.8971
+        ],
+        "fold_rmse": [
+          89.6003,
+          57.5572,
+          77.697,
+          109.7032,
+          68.6245
+        ],
+        "fold_r2": [
+          0.6368,
+          0.8476,
+          0.5671,
+          0.697,
+          0.9031
+        ],
+        "mean_mae": 53.022522881115904,
+        "std_mae": 13.194839065631195,
+        "mean_rmse": 80.63644742386484,
+        "std_rmse": 17.948856435841734,
+        "mean_r2": 0.7303357049004381,
+        "std_r2": 0.12658065689631384
+      },
+      "Gradient Boosting (OHE)": {
+        "fold_mae": [
+          58.9063,
+          36.8021,
+          50.0498,
+          60.6101,
+          47.2256
+        ],
+        "fold_rmse": [
+          80.0645,
+          55.7875,
+          77.4392,
+          90.1356,
+          67.1393
+        ],
+        "fold_r2": [
+          0.71,
+          0.8568,
+          0.5699,
+          0.7955,
+          0.9073
+        ],
+        "mean_mae": 50.718773316389125,
+        "std_mae": 8.616240295366392,
+        "mean_rmse": 74.11320328988276,
+        "std_rmse": 11.727428294953194,
+        "mean_r2": 0.7679100681371503,
+        "std_r2": 0.11885265261953609
+      }
+    }
+  },
+  "test_permutation_importance_rmse": [
+    {
+      "feature": "hr",
+      "rmse_increase_mean": 185.7257795213029,
+      "rmse_increase_std": 2.5628015715928307
+    },
+    {
+      "feature": "workingday",
+      "rmse_increase_mean": 49.28515537346088,
+      "rmse_increase_std": 1.4713042569614356
+    },
+    {
+      "feature": "temp",
+      "rmse_increase_mean": 23.297487791156094,
+      "rmse_increase_std": 0.757866273866769
+    },
+    {
+      "feature": "weekday",
+      "rmse_increase_mean": 17.3858019513237,
+      "rmse_increase_std": 0.5866482972934242
+    },
+    {
+      "feature": "hum",
+      "rmse_increase_mean": 10.227367917542825,
+      "rmse_increase_std": 0.7811368161943253
+    },
+    {
+      "feature": "atemp",
+      "rmse_increase_mean": 7.2312154561239605,
+      "rmse_increase_std": 0.2341943649547847
+    },
+    {
+      "feature": "weathersit",
+      "rmse_increase_mean": 5.71301618416725,
+      "rmse_increase_std": 0.5651387960539496
+    },
+    {
+      "feature": "mnth",
+      "rmse_increase_mean": 5.365645484871644,
+      "rmse_increase_std": 0.47792282319445606
+    },
+    {
+      "feature": "season",
+      "rmse_increase_mean": 4.324475119539353,
+      "rmse_increase_std": 0.2814105867408744
+    },
+    {
+      "feature": "windspeed",
+      "rmse_increase_mean": 0.5354544250760327,
+      "rmse_increase_std": 0.16045065940086625
+    },
+    {
+      "feature": "holiday",
+      "rmse_increase_mean": 0.31451221439067467,
+      "rmse_increase_std": 0.07591105066644586
+    },
+    {
+      "feature": "yr",
+      "rmse_increase_mean": 0.0,
+      "rmse_increase_std": 0.0
+    }
+  ]
+}

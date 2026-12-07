@@ -1,0 +1,71 @@
+# CycleSense — Git Ignore Rules (Option A: Reproducible Clone-and-Run Portfolio Repository)
+#
+# Tracked deliverables intentionally included in Git:
+#   - data/raw/day.csv, data/raw/hour.csv
+#   - data/processed/bikes_daily_clean.csv, data/processed/bikes_hourly_clean.csv
+#   - models/bike_model.joblib, models/model_metrics.json, models/feature_metadata.json, models/experimental/*
+#   - src/*.py, scripts/create_presentation.py, notebooks/*.ipynb, reports/*.md, reports/*.pptx
+#   - visualizations/*.png, visualizations/dashboard_screenshots/*.png, app.py, .streamlit/config.toml, LICENSE
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Testing, type-checking, and linting caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment variables, credentials, and local secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.streamlit/cache/
+*.pem
+*.key
+
+# Microsoft Office temporary lock files
+~$*.pptx
+~$*.docx
+~$*.xlsx
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+logs/
+tmp/
+temp/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system artifacts
+.DS_Store
+Thumbs.db
+desktop.ini

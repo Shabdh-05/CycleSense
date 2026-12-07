@@ -1,0 +1,29 @@
+# CycleSense — Python Dependencies
+# Supported Python versions: Python 3.11 and 3.12 (verified on Python 3.11.8)
+# Note: models/bike_model.joblib was serialized with scikit-learn 1.7.2;
+# keeping scikit-learn in the 1.7.x series preserves direct deserialization compatibility.
+
+# Data manipulation and numerical computing
+numpy>=1.26.0,<3.0.0
+pandas>=2.2.0,<3.0.0
+
+# Statistical analysis and machine learning
+scipy>=1.13.0,<2.0.0
+scikit-learn>=1.7.0,<1.8.0
+joblib>=1.4.0,<2.0.0
+
+# Data visualization
+matplotlib>=3.9.0,<4.0.0
+seaborn>=0.13.0,<1.0.0
+plotly>=5.22.0,<8.0.0
+
+# Interactive dashboard (requires >=1.50.0 for width="stretch" API support)
+streamlit>=1.50.0,<2.0.0
+
+# Optional for interactive Jupyter notebook execution (uncomment if running notebooks locally):
+# jupyterlab>=4.0.0,<5.0.0
+# ipykernel>=6.29.0,<7.0.0
+
+# Optional for regenerating the 8-slide PowerPoint presentation (scripts/create_presentation.py):
+# python-pptx>=1.0.0,<2.0.0
+# Pillow>=10.0.0,<12.0.0

@@ -1,0 +1,128 @@
+{
+  "experiment": "Stage 5.1 Controlled Model Improvement Experiment",
+  "production_model_untouched": true,
+  "artifacts": {
+    "exp_best_stateless_gbr.joblib": {
+      "name": "Tuned GBR (Stateless)",
+      "requires_lag_cnt": false,
+      "params": {
+        "n_estimators": 400,
+        "learning_rate": 0.05,
+        "max_depth": 5,
+        "min_samples_leaf": 15,
+        "subsample": 0.85
+      },
+      "num_features": [
+        "mnth",
+        "hr",
+        "yr",
+        "holiday",
+        "workingday",
+        "temp",
+        "hum",
+        "windspeed",
+        "hr_sin",
+        "hr_cos",
+        "mnth_sin",
+        "mnth_cos",
+        "weekday_sin",
+        "weekday_cos",
+        "is_weekend",
+        "is_commute_window",
+        "atemp"
+      ],
+      "cat_features": [
+        "season",
+        "weathersit",
+        "weekday"
+      ]
+    },
+    "exp_best_lag1h_gbr.joblib": {
+      "name": "Best Combined Model (1h-Ahead Lag + Tuned)",
+      "requires_lag_cnt": true,
+      "forecast_horizon": "1-hour-ahead (requires observed cnt up to t-1h)",
+      "params": {
+        "n_estimators": 400,
+        "learning_rate": 0.05,
+        "max_depth": 5,
+        "min_samples_leaf": 15,
+        "subsample": 0.85
+      },
+      "num_features": [
+        "mnth",
+        "hr",
+        "yr",
+        "holiday",
+        "workingday",
+        "temp",
+        "hum",
+        "windspeed",
+        "hr_sin",
+        "hr_cos",
+        "mnth_sin",
+        "mnth_cos",
+        "weekday_sin",
+        "weekday_cos",
+        "is_weekend",
+        "is_commute_window",
+        "atemp",
+        "lag_1h",
+        "lag_2h",
+        "lag_24h",
+        "lag_168h",
+        "roll_mean_24h",
+        "roll_mean_168h",
+        "lag_1h_valid",
+        "lag_24h_valid",
+        "lag_168h_valid"
+      ],
+      "cat_features": [
+        "season",
+        "weathersit",
+        "weekday"
+      ]
+    },
+    "exp_best_lag24h_gbr.joblib": {
+      "name": "Combined 24h-Ahead Lag + Tuned",
+      "requires_lag_cnt": true,
+      "forecast_horizon": "24-hour-ahead (requires observed cnt up to t-24h)",
+      "params": {
+        "n_estimators": 400,
+        "learning_rate": 0.05,
+        "max_depth": 5,
+        "min_samples_leaf": 15,
+        "subsample": 0.85
+      },
+      "num_features": [
+        "mnth",
+        "hr",
+        "yr",
+        "holiday",
+        "workingday",
+        "temp",
+        "hum",
+        "windspeed",
+        "hr_sin",
+        "hr_cos",
+        "mnth_sin",
+        "mnth_cos",
+        "weekday_sin",
+        "weekday_cos",
+        "is_weekend",
+        "is_commute_window",
+        "atemp",
+        "lag_24h",
+        "lag_48h",
+        "lag_168h",
+        "roll_mean_168h_d1",
+        "lag_24h_valid",
+        "lag_168h_valid"
+      ],
+      "cat_features": [
+        "season",
+        "weathersit",
+        "weekday"
+      ]
+    }
+  }
+}
